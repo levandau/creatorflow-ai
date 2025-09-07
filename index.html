@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CreatorFlow AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                '50': '#f0efff',
+                '100': '#e0dffe',
+                '200': '#c9c7fe',
+                '300': '#a7a2fd',
+                '400': '#867dfa',
+                '500': '#6C63FF',
+                '600': '#5542f7',
+                '700': '#4632e1',
+                '800': '#3929b6',
+                '900': '#30268f',
+                '950': '#1f195f'
+              },
+              pink: {
+                '50': '#fff5f6',
+                '100': '#ffe9ec',
+                '200': '#ffd5db',
+                '300': '#ffb6c1',
+                '400': '#ff8fa0',
+                '500': '#FF6584',
+                '600': '#f84869',
+                '700': '#e92c50',
+                '800': '#c12141',
+                '900': '#a01f39',
+                '950': '#5b0a1d'
+              },
+              'light': '#F7F9FB',
+              'dark': '#121222',
+              'dark-card': '#1E1E2D',
+              'dark-nav': '#1E1E2D',
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/heroicons/2.1.3/24/outline/heroicons.min.css" integrity="sha512-4s1w+7ZrqYfO6zU3s1UfGz43I4p2T4x2d+0unE/bBqH32PzQj+eObox711D2Bq2E+HDUdWBj5qjR2T3Hq8lww==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/heroicons/2.1.3/24/solid/heroicons.min.css" integrity="sha512-wKgP7xLePAmHhS/6OIN+u2/Zgq0oQbbGKIuO924R9xQjdwpT2p9e8iJ5jBfPOK0dJkP/+g/K+YIewrC22j7Lg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.11.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.0/",
+    "react/": "https://esm.sh/react@^19.1.0/",
+    "react": "https://esm.sh/react@^19.1.0",
+    "@heroicons/react/": "https://esm.sh/@heroicons/react@^2.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-light dark:bg-dark font-sans">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "creatorflow-ai",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "vercel-build": "npm run build",
+    "build:backend": "cd backend && npm install --production",
+    "deploy:prepare": "npm run build && npm run build:backend",
+    "deploy:test": "npm run deploy:prepare && echo 'Ready for deployment!'"
+  },
+  "dependencies": {
+    "@google/genai": "^1.11.0",
+    "react-dom": "^19.1.0",
+    "react": "^19.1.0",
+    "@heroicons/react": "^2.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

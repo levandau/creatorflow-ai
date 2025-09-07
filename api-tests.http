@@ -1,0 +1,46 @@
+### Test Backend API
+
+### Health Check
+GET http://localhost:5000/api/health
+
+### Register User
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Test User",
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+### Login User
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+  "password": "password123"
+}
+
+### Get Current User (Replace TOKEN with actual token)
+GET http://localhost:5000/api/auth/me
+Authorization: Bearer TOKEN
+
+### Generate Video Ideas (Replace TOKEN with actual token)
+POST http://localhost:5000/api/tools/video-ideas
+Authorization: Bearer TOKEN
+Content-Type: application/json
+
+{
+  "topic": "React Tutorial"
+}
+
+### Generate Script (Replace TOKEN with actual token)
+POST http://localhost:5000/api/tools/script
+Authorization: Bearer TOKEN
+Content-Type: application/json
+
+{
+  "title": "How to Learn React in 2024",
+  "tone": "Educational"
+}
